@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="vkm78 — Catálogo mayorista de chombas y remeras. Elegí tus prendas, armá tu pedido y envialo por WhatsApp.">
+  <meta name="theme-color" content="#F4F1EA">
+  <title>vkm78 — Chombas y remeras mayoristas</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23111111'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%23F4F1EA'%3Ev%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="img/chomba-pique-negro.jpg">
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#inicio" aria-label="vkm78, ir al inicio">
+        <span class="brand__name">vkm78</span>
+        <span class="brand__sub">Mayorista</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#como-pedir">Cómo pedir</a>
+      </nav>
+
+      <button class="cart-trigger" id="openCartBtn" type="button" aria-haspopup="dialog" aria-controls="cartOverlay" aria-label="Abrir pedido, 0 unidades">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1 12H5L6 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+        <span class="cart-trigger__label">Pedido</span>
+        <span class="cart-trigger__count" id="cartCount" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= PORTADA ================= -->
+    <section class="hero" id="inicio" aria-labelledby="heroTitle">
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">
+            <span class="eyebrow">Catálogo mayorista</span>
+            <span class="hero__dot" aria-hidden="true"></span>
+            <span class="eyebrow eyebrow--muted">Edición 01 · 2026</span>
+          </p>
+          <h1 class="hero__brand" id="heroTitle">vkm78</h1>
+          <p class="hero__tagline">Lo esencial, <em>hecho para durar.</em></p>
+          <p class="hero__desc">Chombas y remeras de calidad superior, con precios mayoristas para tu próxima temporada.</p>
+          <div class="hero__actions">
+            <a class="btn btn--dark btn--lg" href="#catalogo">
+              <span>Ver catálogo</span>
+              <span class="btn__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></span>
+            </a>
+            <span class="hero__note">8 piezas · Chombas &amp; remeras</span>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <figure class="hero__figure">
+            <img src="img/chomba-pique-negro.jpg" alt="Modelo con chomba piqué negra de vkm78" width="1000" height="1250" fetchpriority="high">
+            <span class="hero__shade" aria-hidden="true"></span>
+            <figcaption class="hero__caption">
+              <span class="hero__caption-kicker">Destacado de la colección</span>
+              <span class="hero__caption-row"><span>Chomba Piqué Negro</span><span>$30.900</span></span>
+            </figcaption>
+          </figure>
+          <div class="hero__stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120" class="hero__stamp-svg">
+              <defs><path id="stampCircle" d="M60,60 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"/></defs>
+              <text><textPath href="#stampCircle" startOffset="0">VKM78 · MAYORISTA · EDICIÓN 01 · </textPath></text>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__foot" aria-hidden="true">
+        <span>Chombas &amp; remeras · Edición 2026</span>
+        <span class="hero__scroll"><span class="hero__scroll-line"></span>Deslizá para descubrir</span>
+        <span>Precios mayoristas por unidad</span>
+      </div>
+    </section>
+
+    <!-- ================= MARQUEE ================= -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span class="marquee__item">Algodón peinado</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Piqué premium</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Calce oversize</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Precios mayoristas</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Envíos a coordinar</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Edición 2026</span><span class="marquee__gem"></span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">Algodón peinado</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Piqué premium</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Calce oversize</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Precios mayoristas</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Envíos a coordinar</span><span class="marquee__gem"></span>
+          <span class="marquee__item">Edición 2026</span><span class="marquee__gem"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= CATÁLOGO ================= -->
+    <section class="catalog section" id="catalogo" aria-labelledby="catalogTitle">
+      <div class="container">
+        <header class="section-head reveal">
+          <div class="section-head__meta">
+            <span class="section-num">01</span>
+            <span class="section-rule" aria-hidden="true"></span>
+            <span class="eyebrow">Catálogo</span>
+          </div>
+          <div class="section-head__main">
+            <h2 class="section-title" id="catalogTitle">La colección <em>esencial</em></h2>
+            <p class="section-lead">Ocho piezas atemporales, pensadas para vender y para quedarse. Elegí tus favoritas y armá tu pedido en minutos.</p>
+          </div>
+        </header>
+
+        <div class="catalog__bar reveal">
+          <div class="filters" role="group" aria-label="Filtrar por categoría">
+            <button class="filter is-active" type="button" data-filter="todos" aria-pressed="true">Todo <span class="filter__count">08</span></button>
+            <button class="filter" type="button" data-filter="chombas" aria-pressed="false">Chombas <span class="filter__count">04</span></button>
+            <button class="filter" type="button" data-filter="remeras" aria-pressed="false">Remeras <span class="filter__count">04</span></button>
+          </div>
+          <p class="catalog__count" id="catalogCount" aria-live="polite">Mostrando 8 prendas</p>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+
+        <p class="catalog__footnote reveal">Precios mayoristas expresados en pesos argentinos. Valores por unidad; el envío se coordina al confirmar el pedido.</p>
+      </div>
+    </section>
+
+    <!-- ================= CÓMO PEDIR ================= -->
+    <section class="steps" id="como-pedir" aria-labelledby="stepsTitle">
+      <div class="container">
+        <div class="steps__panel reveal">
+          <div class="steps__head">
+            <div>
+              <p class="eyebrow eyebrow--light">Cómo pedir</p>
+              <h2 class="section-title section-title--light" id="stepsTitle">Tres pasos, <em>cero vueltas.</em></h2>
+            </div>
+            <p class="steps__lead">Sin registro ni pagos online: armás tu pedido, completás tus datos y lo confirmás por WhatsApp.</p>
+          </div>
+          <ol class="steps__list">
+            <li class="step">
+              <span class="step__num">01</span>
+              <h3>Elegí tus prendas</h3>
+              <p>Seleccioná color, talle y cantidad de cada prenda desde el catálogo.</p>
+            </li>
+            <li class="step">
+              <span class="step__num">02</span>
+              <h3>Revisá tu pedido</h3>
+              <p>Ajustá cantidades, editá opciones o eliminá lo que no necesites.</p>
+            </li>
+            <li class="step">
+              <span class="step__num">03</span>
+              <h3>Confirmá por WhatsApp</h3>
+              <p>Completá tus datos, enviá el resumen y coordinamos el envío por chat.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__cta reveal">
+        <p class="eyebrow">¿Listo para tu próximo pedido?</p>
+        <p class="footer__claim">Tu próxima temporada <em>empieza acá.</em></p>
+        <a class="btn btn--dark" href="#catalogo">
+          <span>Ver catálogo</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+        </a>
+      </div>
+      <div class="footer__bar">
+        <p>© 2026 vkm78 · Todos los derechos reservados.</p>
+        <nav class="footer__nav" aria-label="Navegación del pie">
+          <a href="#catalogo">Catálogo</a>
+          <a href="#como-pedir">Cómo pedir</a>
+          <a href="#inicio">Inicio</a>
+        </nav>
+        <a class="footer__top" href="#inicio">Volver arriba ↑</a>
+      </div>
+      <p class="footer__wordmark" aria-hidden="true">vkm78</p>
+    </div>
+  </footer>
+
+  <!-- ================= DETALLE DE PRENDA ================= -->
+  <div class="overlay overlay--product" id="productOverlay" aria-hidden="true" inert>
+    <div class="overlay__backdrop" data-close-overlay="product"></div>
+    <section class="product-sheet" role="dialog" aria-modal="true" aria-labelledby="detailTitle" tabindex="-1">
+      <button class="icon-btn product-sheet__close" id="closeProductBtn" type="button" aria-label="Cerrar detalle">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <figure class="product-sheet__media">
+        <img id="detailImage" src="img/chomba-pique-negro.jpg" alt="" width="1000" height="1250">
+        <span class="product-sheet__tag" id="detailTag">Chomba</span>
+      </figure>
+      <div class="product-sheet__body">
+        <div class="product-sheet__scroll" id="detailScroll">
+          <p class="eyebrow" id="detailKicker">Chombas · Edición 01</p>
+          <h2 class="product-sheet__title" id="detailTitle"></h2>
+          <div class="product-sheet__price-row">
+            <span class="product-sheet__price" id="detailPrice"></span>
+            <span class="product-sheet__unit">Precio mayorista por unidad</span>
+          </div>
+          <p class="product-sheet__desc" id="detailDesc"></p>
+
+          <div class="product-option">
+            <div class="product-option__head">
+              <span class="option-label">Color</span>
+              <span class="option-value" id="detailColorName"></span>
+            </div>
+            <div class="swatches" id="detailColors" role="group" aria-label="Elegir color"></div>
+          </div>
+
+          <div class="product-option">
+            <div class="product-option__head">
+              <span class="option-label">Talles y cantidades</span>
+              <span class="option-value option-value--hint">S a XXL</span>
+            </div>
+            <div class="size-list" id="detailSizes"></div>
+          </div>
+
+          <p class="product-sheet__help">¿Dudas con el calce o la curva de talles? Escribinos por WhatsApp y te ayudamos a elegir.</p>
+        </div>
+
+        <footer class="product-sheet__footer">
+          <div class="product-sheet__summary">
+            <span class="product-sheet__units" id="detailUnits">0 unidades</span>
+            <strong class="product-sheet__subtotal" id="detailSubtotal">$0</strong>
+          </div>
+          <button class="btn btn--dark product-sheet__add" id="addToCartBtn" type="button" disabled>
+            <span id="addToCartLabel">Elegí tus talles</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+        </footer>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= CARRITO LATERAL ================= -->
+  <div class="overlay overlay--cart" id="cartOverlay" aria-hidden="true" inert>
+    <div class="overlay__backdrop" data-close-overlay="cart"></div>
+    <aside class="drawer cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle" tabindex="-1">
+      <header class="cart-drawer__head">
+        <div>
+          <p class="eyebrow">vkm78 · Mayorista</p>
+          <h2 class="cart-drawer__title" id="cartTitle">Tu pedido <span class="cart-drawer__count" id="cartDrawerCount">(0)</span></h2>
+        </div>
+        <button class="icon-btn" id="closeCartBtn" type="button" aria-label="Cerrar pedido">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+      <div class="cart-drawer__body" id="cartBody"></div>
+      <footer class="cart-drawer__foot" id="cartFoot" hidden></footer>
+    </aside>
+  </div>
+
+  <!-- ================= PEDIDO ================= -->
+  <div class="overlay overlay--checkout" id="checkoutOverlay" aria-hidden="true" inert>
+    <div class="overlay__backdrop" data-close-overlay="checkout"></div>
+    <section class="checkout" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle" tabindex="-1">
+      <header class="checkout__top">
+        <button class="link-btn checkout__back" id="checkoutBackBtn" type="button">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+          <span>Volver al pedido</span>
+        </button>
+        <span class="checkout__step" aria-hidden="true">Pedido · Paso final</span>
+        <button class="icon-btn" id="closeCheckoutBtn" type="button" aria-label="Cerrar y volver al pedido">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+      </header>
+
+      <div class="checkout__scroll" id="checkoutScroll">
+        <div class="checkout__intro">
+          <p class="eyebrow">Pedido</p>
+          <h2 class="checkout__title" id="checkoutTitle">Completá tus datos <em>y listo.</em></h2>
+          <p class="checkout__lead">Revisá tu pedido, contanos cómo querés recibirlo y envianos el resumen por WhatsApp. Nosotros confirmamos disponibilidad y envío.</p>
+        </div>
+
+        <div class="checkout__grid">
+          <form class="order-form" id="orderForm" novalidate autocomplete="on">
+            <div class="form-grid">
+              <div class="field field--full">
+                <label for="orderName">Nombre y apellido <span class="req" aria-hidden="true">*</span></label>
+                <input id="orderName" name="nombre" type="text" autocomplete="name" placeholder="Ej.: Martina Gómez" required aria-describedby="errorName">
+                <p class="field__error" id="errorName" aria-live="polite"></p>
+              </div>
+
+              <div class="field">
+                <label for="orderCity">Localidad <span class="req" aria-hidden="true">*</span></label>
+                <input id="orderCity" name="localidad" type="text" autocomplete="address-level2" placeholder="Ej.: Rosario, Santa Fe" required aria-describedby="errorCity">
+                <p class="field__error" id="errorCity" aria-live="polite"></p>
+              </div>
+
+              <div class="field" id="addressField">
+                <label for="orderAddress">Dirección <span class="req" id="addressReq" aria-hidden="true">*</span></label>
+                <input id="orderAddress" name="direccion" type="text" autocomplete="street-address" placeholder="Calle, número, piso/depto" required aria-describedby="addressHint errorAddress">
+                <p class="field__hint" id="addressHint" hidden>Si retirás en showroom, podés dejarla vacía.</p>
+                <p class="field__error" id="errorAddress" aria-live="polite"></p>
+              </div>
+
+              <fieldset class="field field--full shipping-field">
+                <legend>Forma de envío <span class="req" aria-hidden="true">*</span></legend>
+                <div class="shipping-options">
+                  <label class="shipping-option">
+                    <input type="radio" name="envio" value="domicilio" checked>
+                    <span class="shipping-option__box">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h11v10H3zM14 9h4l3 3v4h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+                      <span class="shipping-option__text"><strong>Envío a domicilio</strong><small>Coordinamos el costo por WhatsApp.</small></span>
+                      <span class="shipping-option__dot" aria-hidden="true"></span>
+                    </span>
+                  </label>
+                  <label class="shipping-option">
+                    <input type="radio" name="envio" value="retiro">
+                    <span class="shipping-option__box">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10l1-5h14l1 5M4 10v9h16v-9M4 10c0 1.2 1 2 2 2s2-.8 2-2c0 1.2 1 2 2 2s2-.8 2-2c0 1.2 1 2 2 2s2-.8 2-2c0 1.2 1 2 2 2s2-.8 2-2M9 19v-5h6v5"/></svg>
+                      <span class="shipping-option__text"><strong>Retiro en showroom</strong><small>Coordinamos día y horario por chat.</small></span>
+                      <span class="shipping-option__dot" aria-hidden="true"></span>
+                    </span>
+                  </label>
+                </div>
+                <p class="field__error" id="errorShipping" aria-live="polite"></p>
+              </fieldset>
+
+              <div class="field field--full">
+                <label for="orderNotes">Aclaraciones <span class="optional">(opcional)</span></label>
+                <textarea id="orderNotes" name="aclaraciones" rows="3" placeholder="Horario de entrega, referencias, alguna indicación..."></textarea>
+              </div>
+            </div>
+          </form>
+
+          <aside class="order-summary" aria-labelledby="summaryTitle">
+            <div class="order-summary__head">
+              <p class="eyebrow">Resumen</p>
+              <h3 id="summaryTitle">Tu pedido</h3>
+            </div>
+            <ul class="order-summary__items" id="checkoutItems"></ul>
+            <div class="order-summary__totals">
+              <div class="order-summary__total-row">
+                <div>
+                  <span class="order-summary__total-label">Total</span>
+                  <span class="order-summary__units" id="checkoutUnits">0 unidades</span>
+                </div>
+                <strong class="order-summary__total" id="checkoutTotal">$0</strong>
+              </div>
+              <p class="order-summary__note">El envío se coordina por WhatsApp según tu localidad.</p>
+            </div>
+            <a class="btn btn--dark btn--full btn--wa" id="sendOrderBtn" href="https://wa.me/5491163721579" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor" aria-hidden="true"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.94L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2Zm0 1.8a8.1 8.1 0 1 1-4.12 15.08l-.3-.18-3.08.89.9-2.98-.2-.31A8.1 8.1 0 0 1 12.04 3.8Zm-3.3 4.1c-.18 0-.47.07-.72.34-.25.27-.95.93-.95 2.26 0 1.33.97 2.62 1.1 2.8.14.18 1.9 3.03 4.7 4.13 2.33.92 2.8.74 3.31.69.5-.05 1.63-.66 1.86-1.3.23-.64.23-1.2.16-1.31-.07-.11-.25-.18-.52-.32-.27-.13-1.63-.8-1.88-.9-.25-.09-.44-.13-.62.14-.18.27-.71.9-.87 1.08-.16.18-.32.2-.59.07-.27-.14-1.15-.43-2.2-1.36-.81-.72-1.35-1.62-1.5-1.89-.16-.27-.02-.42.12-.55.12-.12.27-.32.4-.48.14-.16.18-.27.27-.45.09-.18.05-.34-.02-.48-.07-.13-.6-1.48-.84-2.03-.22-.53-.45-.46-.62-.47l-.52-.01Z"/></svg>
+              <span>Enviar pedido</span>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+            <p class="order-summary__fineprint">Se abrirá WhatsApp con el pedido ya escrito. No se realiza ningún pago online.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true">
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg>
+    <span id="toastText"></span>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+IMÁGENES DE DEMOSTRACIÓN — vkm78
+
+Las ocho imágenes de la carpeta /img fueron generadas con inteligencia
+artificial para esta demo, con el modelo FLUX.1-schnell (licencia Apache 2.0)
+a través de AI Horde (aihorde.net) y Hugging Face Spaces. Luego se recortaron
+a formato 4:5 (1000 × 1250 px), se ampliaron/se ajustó el enfoque y se
+retocaron para quitar etiquetas o marcas visibles.
+
+Son imágenes ilustrativas: no son fotografías reales y no representan prendas
+producidas ni vendidas por vkm78. Cualquier parecido con marcas, prendas o
+personas reales es casual.
+
+Archivos:
+- chomba-rayas-arena.jpg — Chomba Rayas Arena
+- chomba-pique-negro.jpg — Chomba Piqué Negro
+- chomba-pique-blanco.jpg — Chomba Piqué Blanco
+- chomba-pique-piedra.jpg — Chomba Piqué Piedra
+- remera-heavy-hueso.jpg — Remera Heavy Cotton Hueso
+- remera-boxy-negra.jpg — Remera Boxy Negra
+- remera-oversize-salvia.jpg — Remera Oversize Salvia
+- remera-manga-larga-hueso.jpg — Remera Manga Larga Hueso
+
+Fuentes tipográficas (carpeta /fonts):
+- Playfair Display — Google Fonts, SIL Open Font License 1.1.
+- Inter — Google Fonts, SIL Open Font License 1.1.
